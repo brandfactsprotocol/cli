@@ -1,0 +1,28 @@
+{
+  "name": "@brandfactsprotocol/cli",
+  "version": "0.1.1",
+  "description": "Brand Facts Protocol (BFP) CLI: validate and scaffold brand-facts.json files",
+  "keywords": [
+    "brand-facts-protocol",
+    "bfp",
+    "brand",
+    "facts",
+    "ai",
+    "agents"
+  ],
+  "homepage": "https://brandfactsprotocol.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brandfactsprotocol/brandfactsprotocol.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "bfp": "bin/bfp.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
